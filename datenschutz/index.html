@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Datenschutzerklärung – Oikos Jarvis</title>
+  <link rel="icon" href="/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<main>
+  <h1>Datenschutzerklärung</h1>
+  <p class="lead">Stand: 11. Dezember 2026</p>
+  <p><strong>Verantwortlich:</strong> OikosLab, E-Mail: <a href="mailto:jarvis@oikoslab.de">jarvis@oikoslab.de</a></p>
+
+  <h2>Worum es geht</h2>
+  <p>Diese Erklärung gilt für die Apps „Oikos Jarvis“ unter Android und Windows, für den Hausassistenten Jarvis und für diese Website. Oikos Jarvis ist ein privates Projekt für eine Familie und wird nicht öffentlich angeboten. Es enthält keine Werbung, keine Analyse- und keine Tracking-Dienste. Der Entwickler erhält aus Apps und Jarvis keine Daten.</p>
+
+  <h2>Diese Website</h2>
+  <p>Die Seiten setzen keine Cookies und laden nichts von Dritten. Sie liegen bei GitHub Pages (GitHub, Inc., USA). Beim Aufruf verarbeitet GitHub die IP-Adresse und technische Zugriffsdaten, um die Seiten auszuliefern und den Dienst zu schützen (berechtigtes Interesse, Art. 6 Abs. 1 Buchst. f DSGVO). Näheres, auch zur Übermittlung in die USA, steht in der <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement">Datenschutzerklärung von GitHub</a>.</p>
+  <p>Wer an die oben genannte Adresse schreibt, dessen E-Mail wird nur zur Beantwortung verwendet.</p>
+
+  <h2>Die Apps</h2>
+
+  <h3>Verbindung über Tailscale</h3>
+  <p>Die Apps verbinden sich über Tailscale, ein privates, verschlüsseltes Netz, das in die Apps eingebaut ist. Dabei erhält der Koordinationsdienst von Tailscale (Tailscale Inc.) die Daten, die jedes Gerät in einem solchen Netz übermitteln muss, etwa Gerätename, öffentlicher Schlüssel, Netzadresse und Verbindungsangaben, sowie die Anmeldung über den Anmeldedienst, den der Nutzer wählt. Dafür gilt die <a href="https://tailscale.com/privacy-policy">Datenschutzerklärung von Tailscale</a>. Der Inhalt der Verbindungen geht verschlüsselt zwischen dem Gerät und dem eigenen Server hin und her, ohne dass der Entwickler ihn erhält. Die Apps senden keine Protokolle an Tailscale.</p>
+
+  <h3>Was die Apps verarbeiten</h3>
+  <p>Sprache über das Mikrofon, getippte Texte, Haus- und Dokumentdaten und Meldungen werden zwischen dem Gerät und den eigenen Servern der Familie übertragen. Auf dem Gerät speichern die Apps ihre Einstellungen, ihre Anmeldungen bei den eigenen Servern, den Zugang zu Meldungen und den Zustand der Verbindung zu Tailscale.</p>
+
+  <h3>Kalender</h3>
+  <p><strong>Android:</strong> Auf Wunsch liest die App die Termine des Handys, nur zur Anzeige auf dem Gerät.</p>
+  <p><strong>Windows:</strong> Auf Wunsch meldet sich die App bei Google an und liest die Kalender, nur lesend (Berechtigung <code>calendar.readonly</code>). Die App fragt Google direkt; die Termine gehen weder an Jarvis noch an den Entwickler. Auf dem PC liegen verschlüsselt der Zugangsschlüssel, die Auswahl der Kalender und eine Kopie der zuletzt geladenen Termine. „Abmelden“ widerruft den Zugriff und löscht diese Dateien.</p>
+
+  <h3>Dokument scannen (Android)</h3>
+  <p>Zum Abfotografieren von Papier öffnet die App den Dokument-Scanner von Google (ML Kit, über die Google Play-Dienste). Die Bilder und das fertige PDF bleiben auf dem Handy und gehen nur nach einer Bestätigung an den eigenen Server. Google kann dabei Nutzungs- und Diagnosedaten des Scanners erhalten, aber keine Bildinhalte.</p>
+
+  <h3>Reiter „Web“ (Android)</h3>
+  <p>Ist er eingeschaltet, lädt die App die Webseiten, die der Nutzer selbst aufruft. Dafür gelten die Datenschutzerklärungen dieser Seiten. Der Reiter erreicht das private Netz nicht.</p>
+
+  <h3>Berechtigungen</h3>
+  <p>Mikrofon (Sprechen mit Jarvis), unter Android außerdem Kalender lesen (Kalenderansicht), Benachrichtigungen (Meldungen), Netzwerkzugriff und VPN (Verbindung über Tailscale). Jede Berechtigung dient nur diesem Zweck.</p>
+
+  <h2 id="google-kalender">Jarvis und Google Kalender</h2>
+  <p>Jarvis läuft auf einem eigenen Rechner der Familie. Wer ihm den Zugriff auf seinen Google Kalender erlaubt, gibt ihm die Berechtigung, Termine zu sehen und zu bearbeiten (<code>calendar.events</code>).</p>
+  <ul>
+    <li><strong>Wofür:</strong> einen Termin eintragen, ändern oder löschen, wenn der Nutzer darum bittet und die Rückfrage bestätigt. Dafür sucht Jarvis den betroffenen Termin und prüft danach, ob die Änderung angekommen ist.</li>
+    <li><strong>Speicherung:</strong> Der Zugangsschlüssel liegt verschlüsselt auf dem eigenen Rechner. Termine hält Jarvis zum Beantworten von Fragen im Arbeitsspeicher.</li>
+    <li><strong>Weitergabe:</strong> An den Entwickler geht nichts. Die Daten werden nicht verkauft, nicht für Werbung genutzt und nicht zum Trainieren von KI-Modellen verwendet. Anfragen zu Terminen verarbeitet das Sprachmodell auf dem eigenen Rechner.</li>
+    <li><strong>Eine Ausnahme, nur nach eigener Aktivierung:</strong> Schaltet die Familie in ihrem Jarvis die Sprachausgabe von OpenAI ein, gehen vorgelesene Antworten und Rückfragen, die Titel und Zeiten von Terminen enthalten können, an OpenAI, um sie in Sprache umzuwandeln.</li>
+    <li><strong>Beenden:</strong> Der Zugriff lässt sich jederzeit unter <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a> widerrufen. Der gespeicherte Zugangsschlüssel kann auf dem eigenen Rechner gelöscht werden.</li>
+  </ul>
+  <p>Die Nutzung und Weitergabe von Informationen, die Apps und Jarvis über Google-APIs erhalten, folgt der <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, einschließlich der Anforderungen zur eingeschränkten Nutzung („Limited Use“).</p>
+
+  <h2>Weitere Dienste des eigenen Jarvis</h2>
+  <p>Die Familie kann in ihrem Jarvis weitere Dienste einschalten, etwa eine Wetterabfrage, Spotify oder Dienste von OpenAI für Gespräche und Sprache. Dann gehen die dafür nötigen Daten an den jeweiligen Anbieter, und es gilt dessen Datenschutzerklärung. Ohne diese Einschaltung geschieht das nicht.</p>
+
+  <h2>Löschen</h2>
+  <p>Mit „Tailscale abmelden“ und dem Deinstallieren der App wird entfernt, was die App auf dem Gerät gespeichert hat. Ein Gerät lässt sich in der Verwaltung des eigenen Tailscale-Netzes löschen. Daten auf den eigenen Servern verwaltet die Familie selbst. Beim Entwickler liegen keine Daten aus Apps oder Jarvis.</p>
+
+  <h2>Deine Rechte</h2>
+  <p>Du hast nach der DSGVO das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Widerspruch und Datenübertragbarkeit sowie das Recht auf Beschwerde bei einer Datenschutz-Aufsichtsbehörde. Anfragen an <a href="mailto:jarvis@oikoslab.de">jarvis@oikoslab.de</a>.</p>
+</main>
+<footer>
+  <p><a href="/">Startseite</a> · Kontakt: <a href="mailto:jarvis@oikoslab.de">jarvis@oikoslab.de</a></p>
+</footer>
+</body>
+</html>

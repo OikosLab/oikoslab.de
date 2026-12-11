@@ -1,0 +1,56 @@
+:root {
+  color-scheme: dark;
+  --bg: #050912;
+  --card: #0c1424;
+  --line: #1d2b45;
+  --text: #e6eefb;
+  --muted: #9fb0cc;
+  --accent: #3fd8ff;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 17px/1.6 system-ui, "Segoe UI", Roboto, sans-serif;
+}
+
+main, footer {
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+header {
+  text-align: center;
+  padding: 3rem 0 1rem;
+}
+
+header img { width: 128px; height: 128px; }
+
+h1 { font-size: 2rem; line-height: 1.25; margin: .5rem 0; }
+h2 { font-size: 1.25rem; margin: 2rem 0 .5rem; }
+h3 { font-size: 1.05rem; margin: 1.5rem 0 .25rem; }
+
+a { color: var(--accent); overflow-wrap: anywhere; }
+
+.lead { color: var(--muted); margin-top: 0; }
+
+section.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: .25rem 1.25rem .75rem;
+  margin: 1.25rem 0;
+}
+
+footer {
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  margin-top: 3rem;
+  padding-top: 1rem;
+  padding-bottom: 2rem;
+  font-size: .95rem;
+}
