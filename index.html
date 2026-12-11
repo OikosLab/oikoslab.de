@@ -2,7 +2,7 @@
 <html lang="de">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Oikos Jarvis ist der private Hausassistent einer Familie, mit Apps für Windows und Android.">
   <title>Oikos Jarvis – der private Hausassistent einer Familie</title>
@@ -10,6 +10,7 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<canvas id="netz" aria-hidden="true"></canvas>
 <main>
   <header>
     <img src="logo.svg" alt="">
@@ -17,7 +18,9 @@
     <p class="lead">Der private Hausassistent einer Familie. „Oikos“ ist griechisch für Haus.</p>
   </header>
 
-  <p>Jarvis läuft auf einem eigenen Rechner zu Hause. Die Apps „Oikos Jarvis“ für Windows und Android verbinden sich mit den eigenen Servern der Familie über ein privates, verschlüsseltes Netz.</p>
+  <section class="card">
+    <p>Jarvis läuft auf einem eigenen Rechner zu Hause. Die Apps „Oikos Jarvis“ für Windows und Android verbinden sich mit den eigenen Servern der Familie über ein privates, verschlüsseltes Netz.</p>
+  </section>
 
   <section class="card">
     <h2>Was Jarvis kann</h2>
@@ -47,5 +50,6 @@
 <footer>
   <p><a href="/datenschutz/">Datenschutzerklärung</a> · Kontakt: <a href="mailto:jarvis@oikoslab.de">jarvis@oikoslab.de</a></p>
 </footer>
+<script src="netz.js"></script>
 </body>
 </html>
