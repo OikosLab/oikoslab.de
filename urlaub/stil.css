@@ -38,3 +38,4 @@ footer{color:var(--mut);font-size:14px;padding-block:10px 40px;border-top:1px so
 .rechnung th,.rechnung td{text-align:start;padding:8px 10px 8px 0;border-bottom:1px solid var(--linie);vertical-align:top}
 .rechnung th:nth-child(2){color:var(--grh)}.rechnung th:nth-child(3){color:var(--esh)}
 .rechnung .summe td{font-weight:700}.rechnung .kaution td{color:var(--mut)}
+.anreise{padding-block:20px 0}.anreise .orte{padding-block:10px}.ort h3{font-size:22px;margin:0 0 6px}

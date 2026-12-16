@@ -1,8 +1,9 @@
 {
   // Vergleichsbalken: Werte aus den Inseraten (Stand 16.12.2026)
   const werte = [
-    { name: 'Summe', k: 5054, m: 5357, f: v => v.toLocaleString('de-DE') + ' €' },
-    { name: 'Pro Kopf', k: 389, m: 412, f: v => 'ca. ' + v + ' €' },
+    { name: 'Gesamt', k: 13174, m: 12154, f: v => v.toLocaleString('de-DE') + ' €' },
+    { name: 'Pro Kopf', k: 1013, m: 935, f: v => 'ca. ' + v.toLocaleString('de-DE') + ' €' },
+    { name: 'Anreise', k: 255, m: 230, f: (v, o) => o === 'k' ? 'ca. 4 Std. 15 Min.' : 'ca. 3 Std. 50 Min.' },
     { name: 'Schlafzimmer', k: 10, m: 8, f: v => v },
     { name: 'Bäder', k: 8, m: 7, f: v => v },
     { name: 'Bewertung', k: 93, m: 97, f: (v, o) => o === 'k' ? '4,65 / 5' : '9,7 / 10' }
