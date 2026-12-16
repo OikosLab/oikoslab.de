@@ -39,3 +39,4 @@ footer{color:var(--mut);font-size:14px;padding-block:10px 40px;border-top:1px so
 .rechnung th:nth-child(2){color:var(--grh)}.rechnung th:nth-child(3){color:var(--esh)}
 .rechnung .summe td{font-weight:700}.rechnung .kaution td{color:var(--mut)}
 .anreise{padding-block:20px 0}.anreise .orte{padding-block:10px}.ort h3{font-size:22px;margin:0 0 6px}
+.endsumme{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:12px 0 6px}.endsumme div{background:var(--kart);border:1px solid var(--linie);border-top:8px solid;border-radius:14px;padding:14px 16px;display:grid;gap:2px}.endsumme .korfu{border-top-color:var(--gr)}.endsumme .mallorca{border-top-color:var(--es)}.endsumme span{font-size:14px;color:var(--mut)}.endsumme strong{font-size:clamp(26px,6vw,38px);line-height:1.1;white-space:nowrap}
