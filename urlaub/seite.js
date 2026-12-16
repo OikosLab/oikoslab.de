@@ -1,8 +1,8 @@
 {
   // Vergleichsbalken: Werte aus den Inseraten (Stand 16.12.2026)
   const werte = [
-    { name: 'Gesamtpreis', k: 4934, m: 6191, f: v => v.toLocaleString('de-DE') + ' €' },
-    { name: 'Pro Kopf', k: 380, m: 476, f: v => 'ca. ' + v + ' €' },
+    { name: 'Summe', k: 5054, m: 5357, f: v => v.toLocaleString('de-DE') + ' €' },
+    { name: 'Pro Kopf', k: 389, m: 412, f: v => 'ca. ' + v + ' €' },
     { name: 'Schlafzimmer', k: 10, m: 8, f: v => v },
     { name: 'Bäder', k: 8, m: 7, f: v => v },
     { name: 'Bewertung', k: 93, m: 97, f: (v, o) => o === 'k' ? '4,65 / 5' : '9,7 / 10' }
@@ -15,15 +15,4 @@
   }).join('');
   // Breite per CSSOM setzen, weil die CSP keine Inline-Styles erlaubt
   for (const i of box.querySelectorAll('i[data-w]')) i.style.width = i.dataset.w + '%';
-
-  const knopf = document.getElementById('kopieren');
-  const meldung = document.getElementById('meldung');
-  knopf.addEventListener('click', async () => {
-    try {
-      await navigator.clipboard.writeText(document.getElementById('text').textContent);
-      meldung.textContent = 'Kopiert';
-    } catch {
-      meldung.textContent = 'Bitte den Text oben markieren und kopieren';
-    }
-  });
 }

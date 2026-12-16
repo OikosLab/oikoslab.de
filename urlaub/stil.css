@@ -29,12 +29,12 @@ h3{font-size:16px;margin:18px 0 4px}
 .kopf{margin:2px 0 10px;font-weight:600}
 ul{padding-left:1.1em;margin:6px 0}li{margin:5px 0}
 .hinweis{font-size:14px;color:var(--mut)}
-.knopf,button{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:23px;font:inherit;font-weight:700;text-decoration:none;color:#fff;border:0;cursor:pointer;margin-top:14px}
+.knopf{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:23px;font:inherit;font-weight:700;text-decoration:none;color:#fff;border:0;cursor:pointer;margin-top:14px}
 .korfu .knopf{background:var(--gr)}.mallorca .knopf{background:var(--es)}
-button{background:#1f8a5b}
-.knopf:focus-visible,button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
-.teilen{padding-block:16px 30px}
-pre{white-space:pre-wrap;background:var(--kart);border:1px solid var(--linie);border-radius:10px;padding:14px;font:15px/1.5 ui-monospace,Consolas,monospace;margin:8px 0 0}
-#meldung{margin-left:12px;color:var(--mut)}
+.knopf:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 footer{color:var(--mut);font-size:14px;padding-block:10px 40px;border-top:1px solid var(--linie)}
 @media(max-width:560px){.zeile{grid-template-columns:1fr}.zeile .name{grid-row:auto}.ort{padding:18px}}
+.rechnung{width:100%;max-width:720px;border-collapse:collapse;font-size:15px;margin:6px 0 10px;font-variant-numeric:tabular-nums}
+.rechnung th,.rechnung td{text-align:start;padding:8px 10px 8px 0;border-bottom:1px solid var(--linie);vertical-align:top}
+.rechnung th:nth-child(2){color:var(--grh)}.rechnung th:nth-child(3){color:var(--esh)}
+.rechnung .summe td{font-weight:700}.rechnung .kaution td{color:var(--mut)}
