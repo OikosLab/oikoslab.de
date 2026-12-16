@@ -1,0 +1,40 @@
+:root{color-scheme:light dark;--bg:light-dark(#fffaf2,#0f1a22);--ink:light-dark(#1b2530,#eef2f5);--mut:light-dark(#5a6672,#a9b6c2);--kart:light-dark(#fff,#16242f);--linie:light-dark(#eadfcd,#26394a);--gr:#1565a8;--es:#b2502a;--grh:light-dark(#1565a8,#6fb6ee);--esh:light-dark(#b2502a,#f0956a)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+.hero{background:light-dark(#fff3df,#1b2a35)}
+.bild{display:block;width:100%;height:clamp(220px,42vw,460px)}
+.titel,main,footer{max-width:1100px;margin:0 auto;padding:0 18px}
+.titel{padding-block:22px 26px}
+h1{font-size:clamp(30px,5vw,50px);line-height:1.05;margin:0 0 10px;letter-spacing:-.01em}
+.eckdaten{margin:0;color:var(--mut);font-size:17px}
+h2{font-size:24px;line-height:1.15;margin:0 0 8px}
+h3{font-size:16px;margin:18px 0 4px}
+.kurz{padding-block:30px 10px}
+.kurz>p{max-width:68ch;margin:0 0 18px}
+.stand{color:var(--mut);font-size:14px}
+.zeile{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:4px 14px;margin-bottom:14px;align-items:center}
+.zeile .name{font-weight:700;font-size:15px;grid-row:span 2}
+.bar{white-space:nowrap;display:flex;align-items:center;gap:8px;font-size:14px;font-variant-numeric:tabular-nums}
+.bar i{display:block;height:14px;border-radius:7px}
+.bar.k i{background:var(--gr)}.bar.m i{background:var(--es)}
+.orte{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:20px;padding-block:20px}
+.ort{background:var(--kart);border:1px solid var(--linie);border-radius:14px;padding:22px;border-top:8px solid}
+.korfu{border-top-color:var(--gr)}.mallorca{border-top-color:var(--es)}
+.land{margin:0 0 4px;font-size:14px;font-weight:600}
+.korfu .land{color:var(--grh)}.mallorca .land{color:var(--esh)}
+.lage{margin:0 0 12px;color:var(--mut)}
+.preis{margin:0;font-size:17px}
+.preis strong{font-size:34px;line-height:1.1}
+.preis span{color:var(--mut);font-size:14px}
+.kopf{margin:2px 0 10px;font-weight:600}
+ul{padding-left:1.1em;margin:6px 0}li{margin:5px 0}
+.hinweis{font-size:14px;color:var(--mut)}
+.knopf,button{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:23px;font:inherit;font-weight:700;text-decoration:none;color:#fff;border:0;cursor:pointer;margin-top:14px}
+.korfu .knopf{background:var(--gr)}.mallorca .knopf{background:var(--es)}
+button{background:#1f8a5b}
+.knopf:focus-visible,button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.teilen{padding-block:16px 30px}
+pre{white-space:pre-wrap;background:var(--kart);border:1px solid var(--linie);border-radius:10px;padding:14px;font:15px/1.5 ui-monospace,Consolas,monospace;margin:8px 0 0}
+#meldung{margin-left:12px;color:var(--mut)}
+footer{color:var(--mut);font-size:14px;padding-block:10px 40px;border-top:1px solid var(--linie)}
+@media(max-width:560px){.zeile{grid-template-columns:1fr}.zeile .name{grid-row:auto}.ort{padding:18px}}
