@@ -40,3 +40,10 @@ footer{color:var(--mut);font-size:14px;padding-block:10px 40px;border-top:1px so
 .rechnung .summe td{font-weight:700}.rechnung .kaution td{color:var(--mut)}
 .anreise{padding-block:20px 0}.anreise .orte{padding-block:10px}.ort h3{font-size:22px;margin:0 0 6px}
 .endsumme{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:12px 0 6px}.endsumme div{background:var(--kart);border:1px solid var(--linie);border-top:8px solid;border-radius:14px;padding:14px 16px;display:grid;gap:2px}.endsumme .korfu{border-top-color:var(--gr)}.endsumme .mallorca{border-top-color:var(--es)}.endsumme span{font-size:14px;color:var(--mut)}.endsumme strong{font-size:clamp(26px,6vw,38px);line-height:1.1;white-space:nowrap}
+.flugsuche{padding-block:24px 6px}.flugsuche>p{max-width:68ch;margin:0 0 14px}
+.felder{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:12px 14px;margin:0 0 14px}
+.felder label{display:block;font-size:15px;font-weight:700;margin-bottom:4px}
+.felder select,.felder input{width:100%;height:46px;padding:0 12px;font:inherit;color:var(--ink);background:var(--kart);border:1px solid var(--mut);border-radius:10px}
+.felder :focus-visible{outline:3px solid var(--grh);outline-offset:2px}
+#fl-text{font-weight:600}
+.anbieter{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:14px}.anbieter[hidden]{display:none}.anbieter .knopf{background:var(--gr);margin:0}

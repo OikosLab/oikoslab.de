@@ -9,7 +9,7 @@
 <meta name="description" content="Zwei Ferienhäuser für 23.–31. Oktober 2027 im Vergleich: Villa auf Korfu und Finca auf Mallorca.">
 <meta property="og:title" content="Herbsturlaub 2027: Korfu oder Mallorca?">
 <meta property="og:description" content="Zwei Ferienhäuser für 23.–31. Oktober 2027 im Vergleich: Haus, Flüge ab Düsseldorf, Mietwagen, Lage.">
-<link rel="stylesheet" href="stil.css?v=2026121601">
+<link rel="stylesheet" href="stil.css?v=2026122601">
 </head>
 <body>
 
@@ -125,6 +125,24 @@
     <p class="stand">Fahrzeiten laut Google Maps ohne Verkehr, dazu ca. 45 Minuten für Gepäck und Mietwagen. Zur Villa auf Korfu ist als Ziel Sidari gerechnet, sie liegt 800 m davon.</p>
   </section>
 
+  <section class="flugsuche">
+    <h2>Flüge selbst suchen</h2>
+    <p>Andere Tage oder ein anderer Flughafen? Auswählen und beim Anbieter die aktuellen Preise ansehen.</p>
+    <div class="felder">
+      <div><label for="fl-ziel">Ziel</label><select id="fl-ziel"><option value="CFU">Korfu</option><option value="PMI">Mallorca</option></select></div>
+      <div><label for="fl-ab">Abflug ab</label><select id="fl-ab"><option value="DUS">Düsseldorf</option><option value="NRN">Weeze</option><option value="CGN">Köln/Bonn</option><option value="DTM">Dortmund</option><option value="FMO">Münster/Osnabrück</option><option value="PAD">Paderborn</option><option value="FRA">Frankfurt</option></select></div>
+      <div><label for="fl-hin">Hinflug</label><input id="fl-hin" type="date" value="2027-10-23"></div>
+      <div><label for="fl-rueck">Rückflug</label><input id="fl-rueck" type="date" value="2027-10-31"></div>
+    </div>
+    <p id="fl-text" role="status">Düsseldorf nach Korfu, 23.10.2027 bis 31.10.2027, 8 Nächte</p>
+    <div class="anbieter" id="fl-links">
+      <a class="knopf" id="fl-google" rel="noopener noreferrer" href="https://www.google.com/travel/flights?hl=de&amp;curr=EUR&amp;q=Flights%20from%20DUS%20to%20CFU%20on%202027-10-23%20through%202027-10-31">Google Flüge</a>
+      <a class="knopf" id="fl-sky" rel="noopener noreferrer" href="https://www.skyscanner.de/transport/fluge/dus/cfu/271023/271031/">Skyscanner</a>
+      <a class="knopf" id="fl-kayak" rel="noopener noreferrer" href="https://www.kayak.de/flights/DUS-CFU/2027-10-23/2027-10-31?sort=price_a">Kayak</a>
+    </div>
+    <p class="stand">Die Suche gilt für eine Person, wie die Flugpreise oben. Für alle 13 zusammen kann der Preis pro Kopf höher sein, weil die günstigsten Plätze begrenzt sind.</p>
+  </section>
+
   <div class="orte">
     <article class="ort korfu">
       <p class="land">Griechenland · Korfu · über Airbnb</p>
@@ -176,6 +194,6 @@
 </main>
 
 <footer><p>Private Übersicht, Angaben aus den Inseraten (Stand 16.12.2026). Fotos und Buchung bei den Anbietern.</p></footer>
-<script src="seite.js?v=2026121601"></script>
+<script src="seite.js?v=2026122601"></script>
 </body>
 </html>
