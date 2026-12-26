@@ -2,14 +2,14 @@
 <html lang="de">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src https://www.ryanair.com; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Herbsturlaub 2027: Korfu oder Mallorca?</title>
 <meta name="description" content="Zwei Ferienhäuser für 23.–31. Oktober 2027 im Vergleich: Villa auf Korfu und Finca auf Mallorca.">
 <meta property="og:title" content="Herbsturlaub 2027: Korfu oder Mallorca?">
 <meta property="og:description" content="Zwei Ferienhäuser für 23.–31. Oktober 2027 im Vergleich: Haus, Flüge ab Düsseldorf, Mietwagen, Lage.">
-<link rel="stylesheet" href="stil.css?v=2026122601">
+<link rel="stylesheet" href="stil.css?v=2026122602">
 </head>
 <body>
 
@@ -141,6 +141,17 @@
       <a class="knopf" id="fl-kayak" rel="noopener noreferrer" href="https://www.kayak.de/flights/DUS-CFU/2027-10-23/2027-10-31?sort=price_a">Kayak</a>
     </div>
     <p class="stand">Die Suche gilt für eine Person, wie die Flugpreise oben. Für alle 13 zusammen kann der Preis pro Kopf höher sein, weil die günstigsten Plätze begrenzt sind.</p>
+    <div id="fl-live" hidden>
+      <h3>Live-Preise von Ryanair</h3>
+      <p>Direktflüge ab Weeze, Köln/Bonn und Münster/Osnabrück, bis zu 4 Tage um die gewählten Reisetage.</p>
+      <button class="knopf" id="fl-laden" type="button">Live-Preise laden</button>
+      <p class="stand">Erst beim Klick fragt dein Browser die Preise direkt bei Ryanair ab. Ryanair erhält dabei deine IP-Adresse.</p>
+      <p id="fl-stand" role="status"></p>
+      <table class="rechnung preise" id="fl-tabelle" hidden>
+        <thead><tr><th>Ab</th><th>Hin</th><th>Zurück</th><th>Pro Person</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
   </section>
 
   <div class="orte">
@@ -194,6 +205,6 @@
 </main>
 
 <footer><p>Private Übersicht, Angaben aus den Inseraten (Stand 16.12.2026). Fotos und Buchung bei den Anbietern.</p></footer>
-<script src="seite.js?v=2026122601"></script>
+<script src="seite.js?v=2026122602"></script>
 </body>
 </html>

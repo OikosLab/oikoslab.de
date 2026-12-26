@@ -47,3 +47,7 @@ footer{color:var(--mut);font-size:14px;padding-block:10px 40px;border-top:1px so
 .felder :focus-visible{outline:3px solid var(--grh);outline-offset:2px}
 #fl-text{font-weight:600}
 .anbieter{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:14px}.anbieter[hidden]{display:none}.anbieter .knopf{background:var(--gr);margin:0}
+#fl-live{border-top:1px solid var(--linie);padding-top:18px;margin-top:20px}#fl-live h3{font-size:20px;margin:0 0 4px}#fl-live p{max-width:68ch;margin:0 0 10px}
+#fl-laden{background:var(--gr);margin:0 0 10px}#fl-laden:disabled{opacity:.6;cursor:default}
+.preise small{display:block;color:var(--mut);font-size:13px}.preise a{color:var(--grh);font-weight:700}.rechnung.preise th{color:var(--ink)}
+@media(max-width:560px){.preise{font-size:14px}.preise th,.preise td{padding-right:6px}}
