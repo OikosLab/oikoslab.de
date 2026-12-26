@@ -1,5 +1,5 @@
 {
-  // Flugsuche: baut aus der Auswahl Links; Live-Preise holt sie erst nach einem Klick bei Ryanair
+  // Flug- und Mietwagensuche: baut aus der Auswahl Links; Live-Preise holt sie erst nach einem Klick bei Ryanair
   const $ = id => document.getElementById('fl-' + id);
   const felder = ['ab', 'hin', 'rueck'].map($);
   const ZIEL = 'CFU';
@@ -11,13 +11,15 @@
     const ok = naechte > 0;
     lauf++; // Auswahl geändert: geladene Preise gelten nicht mehr
     $('tabelle').hidden = true; $('stand').textContent = ''; $('laden').disabled = !ok;
-    $('links').hidden = !ok;
+    $('links').hidden = $('auto').hidden = $('autotext').hidden = !ok;
     if (!ok) { $('text').textContent = 'Bitte beide Tage wählen, der Rückflug muss nach dem Hinflug liegen.'; return; }
     $('text').textContent = `${ab.options[ab.selectedIndex].text} nach Korfu, ${tag(h)} bis ${tag(r)}, ${naechte} ${naechte === 1 ? 'Nacht' : 'Nächte'}`;
     const kurz = s => s.slice(2).replaceAll('-', '');
     $('google').href = 'https://www.google.com/travel/flights?hl=de&curr=EUR&q=' + encodeURIComponent(`Flights from ${ab.value} to ${ZIEL} on ${h} through ${r}`);
     $('sky').href = `https://www.skyscanner.de/transport/fluge/${ab.value.toLowerCase()}/${ZIEL.toLowerCase()}/${kurz(h)}/${kurz(r)}/`;
     $('kayak').href = `https://www.kayak.de/flights/${ab.value}-${ZIEL}/${h}/${r}?sort=price_a`;
+    $('autotext').textContent = `Flughafen Korfu, ${tag(h)} bis ${tag(r)}`;
+    $('auto').href = `https://www.kayak.de/cars/${ZIEL}/${h}/${r}?sort=price_a`;
   };
   const RYANAIR = { NRN: 'Weeze', CGN: 'Köln/Bonn', FMO: 'Münster/Osnabrück', NUE: 'Nürnberg', BER: 'Berlin' };
   const euro = n => n.toLocaleString('de-DE', { style: 'currency', currency: 'EUR' });
