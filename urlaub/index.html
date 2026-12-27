@@ -9,7 +9,7 @@
 <meta name="description" content="23.–31. Oktober 2027 auf Korfu: Flüge, Mietwagen, Anreise, Kosten und Haus.">
 <meta property="og:title" content="Herbsturlaub 2027 auf Korfu">
 <meta property="og:description" content="23.–31. Oktober 2027 auf Korfu: Flüge, Mietwagen, Anreise, Kosten und Haus.">
-<link rel="stylesheet" href="stil.css?v=2026122606">
+<link rel="stylesheet" href="stil.css?v=2026122701">
 </head>
 <body>
 
@@ -51,26 +51,27 @@
 <main>
   <section class="flugsuche">
     <h2>Flüge nach Korfu suchen</h2>
-    <p>Flughafen und Reisetage auswählen und beim Anbieter die aktuellen Preise ansehen.</p>
+    <p>Flughafen, Reisetage und Personenzahl auswählen und beim Anbieter die aktuellen Preise ansehen.</p>
     <div class="felder">
       <div><label for="fl-ab">Abflug ab</label><select id="fl-ab"><option value="DUS">Düsseldorf</option><option value="NRN">Weeze</option><option value="CGN">Köln/Bonn</option><option value="DTM">Dortmund</option><option value="FMO">Münster/Osnabrück</option><option value="PAD">Paderborn</option><option value="FRA">Frankfurt</option><option value="NUE">Nürnberg</option><option value="BER">Berlin</option></select></div>
       <div><label for="fl-hin">Hinflug</label><input id="fl-hin" type="date" value="2027-10-23"></div>
       <div><label for="fl-rueck">Rückflug</label><input id="fl-rueck" type="date" value="2027-10-31"></div>
+      <div><label for="fl-pers">Personen</label><select id="fl-pers"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option><option>11</option><option>12</option><option selected>13</option><option>14</option><option>15</option><option>16</option><option>17</option><option>18</option><option>19</option><option>20</option><option>21</option></select></div>
     </div>
-    <p id="fl-text" role="status">Düsseldorf nach Korfu, 23.10.2027 bis 31.10.2027, 8 Nächte</p>
+    <p id="fl-text" role="status">Düsseldorf nach Korfu, 23.10.2027 bis 31.10.2027, 8 Nächte, 13 Personen</p>
     <div class="anbieter" id="fl-links">
       <a class="knopf" id="fl-google" rel="noopener noreferrer" href="https://www.google.com/travel/flights?hl=de&amp;curr=EUR&amp;q=Flights%20from%20DUS%20to%20CFU%20on%202027-10-23%20through%202027-10-31">Google Flüge</a>
       <a class="knopf" id="fl-sky" rel="noopener noreferrer" href="https://www.skyscanner.de/transport/fluge/dus/cfu/271023/271031/">Skyscanner</a>
       <a class="knopf" id="fl-kayak" rel="noopener noreferrer" href="https://www.kayak.de/flights/DUS-CFU/2027-10-23/2027-10-31?sort=price_a">Kayak</a>
     </div>
-    <p class="stand">Die Suche gilt für eine Person, wie die Flugpreise unten. Für alle 13 zusammen kann der Preis pro Kopf höher sein, weil die günstigsten Plätze begrenzt sind.</p>
+    <p class="stand" id="fl-hinweis">Bei mehr als 8 Personen suchen diese Links den Preis für eine Person. Für alle 13 zusammen kann der Preis pro Kopf höher sein, weil die günstigsten Plätze begrenzt sind.</p>
     <div class="fl-block">
       <h3>Direktflüge ab Düsseldorf, 23. bis 31. Oktober 2027</h3>
       <table class="rechnung preise">
         <thead><tr><th>Airline</th><th>Hin</th><th>Zurück</th><th>Pro Person</th></tr></thead>
         <tbody>
-          <tr><td>Condor<small>hin und zurück</small></td><td>Sa., 23.10.<small>06:00–09:30</small></td><td>So., 31.10.<small>10:25–12:10</small></td><td><b>529 €</b><small>× 13: ca. 6.877 €</small></td></tr>
-          <tr><td>Condor und Eurowings<small>getrennt gebucht</small></td><td>Sa., 23.10.<small>06:00–09:30</small></td><td>So., 31.10.<small>14:10–15:50</small></td><td><b>575 €</b><small>× 13: ca. 7.475 €</small></td></tr>
+          <tr><td>Condor<small>hin und zurück</small></td><td>Sa., 23.10.<small>06:00–09:30</small></td><td>So., 31.10.<small>10:25–12:10</small></td><td><b>529 €</b><small data-preis="529">für 13: ca. 6.877 €</small></td></tr>
+          <tr><td>Condor und Eurowings<small>getrennt gebucht</small></td><td>Sa., 23.10.<small>06:00–09:30</small></td><td>So., 31.10.<small>14:10–15:50</small></td><td><b>575 €</b><small data-preis="575">für 13: ca. 7.475 €</small></td></tr>
         </tbody>
       </table>
       <p class="stand">Stand 17.12.2026 laut Google Flüge, für einen Erwachsenen ohne Aufgabegepäck, Ortszeiten. Diese Liste aktualisiert sich nicht selbst. Am 16.12. kostete Condor mit Eurowings noch 554 €, damit ist unten bei den Kosten gerechnet.</p>
@@ -169,6 +170,6 @@
 </main>
 
 <footer><p>Private Übersicht, Angaben aus dem Inserat (Stand 16.12.2026). Fotos beim Anbieter.</p></footer>
-<script src="seite.js?v=2026122606"></script>
+<script src="seite.js?v=2026122701"></script>
 </body>
 </html>
